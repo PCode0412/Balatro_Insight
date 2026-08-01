@@ -1,6 +1,6 @@
 # 🃏 Balatro Insight
 
-Balatro Insight is a web application that helps players analyze and visualize their Balatro gameplay. Instead of only tracking scores, it aims to uncover patterns in a player's strategy, deck choices, Joker usage, and overall performance.
+Balatro Insight is a web application that helps players analyze and visualize their Balatro gameplay. Instead of only tracking scores, it aims to uncover patterns in a player's strategy, deck choices, Joker usage, and overall performance. (https://balatro-insight.vercel.app/)
 
 > Turn your Balatro runs into meaningful insights.
 
