@@ -1,17 +1,100 @@
-# React + Vite
+# 🃏 Balatro Insight
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Balatro Insight is a web application that helps players analyze and visualize their Balatro gameplay. Instead of only tracking scores, it aims to uncover patterns in a player's strategy, deck choices, Joker usage, and overall performance.
 
-Currently, two official plugins are available:
+> Turn your Balatro runs into meaningful insights.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 📊 Interactive dashboard
+- 🃏 Joker usage analytics
+- 🎴 Deck performance tracking
+- 🎯 Stake progression analysis
+- 📈 Win/Loss statistics
+- 📉 Performance visualizations
+- 🔍 Detailed run history
+- 🌙 Modern responsive UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Tech Stack
 
-## Expanding the Oxlint configuration
+### Frontend
+- React
+- JavaScript
+- Vite
+- Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-"# Balatro_Insight" 
+### Charts & Visualization
+- Chart.js / Recharts
+
+### Backend *(Planned)*
+- FastAPI
+- Python
+
+### Database *(Planned)*
+- PostgreSQL
+
+## 📷 Preview
+
+> Screenshots coming soon.
+
+## 📂 Project Structure
+
+```
+balatroinsight/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   └── App.jsx
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## 🛠️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/yourusername/balatroinsight.git
+```
+
+Navigate to the project
+
+```bash
+cd balatroinsight
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+## 🎯 Vision
+
+Balatro Insight is designed to evolve beyond a simple statistics tracker. The long-term goal is to provide meaningful gameplay analysis, including:
+
+- Playstyle detection
+- Joker synergy analysis
+- Boss blind statistics
+- Deck recommendations
+- Community comparisons
+- Personalized gameplay insights
+
+## 🤝 Contributing
+
+Contributions, feature suggestions, and feedback are welcome. Feel free to open an issue or submit a pull request.
+
+## 📄 License
+
+This project is licensed under the MIT License.
